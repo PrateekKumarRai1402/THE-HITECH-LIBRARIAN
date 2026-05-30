@@ -1,0 +1,34 @@
+# Library Bot (P07) — Python dependencies
+# Install with:
+#   pip install -r requirements.txt
+#
+# Note: face_recognition requires cmake + dlib.
+# On Windows, install via:
+#   pip install cmake dlib face-recognition
+# On Linux/macOS:
+#   sudo apt-get install cmake libboost-all-dev   # Linux
+#   brew install cmake                             # macOS
+
+# ── Core GUI ─────────────────────────────────────────────────────────────
+# tkinter is bundled with CPython; no pip install needed.
+
+# ── Vision ────────────────────────────────────────────────────────────────
+# ── Computer Vision & Biometrics ──────────────────────────────────────────
+opencv-python-headless>=4.8.0
+face-recognition>=1.3.0
+pyzbar>=0.1.9
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# ── Kiosk Interface ───────────────────────────────────────────────────────
+streamlit>=1.26.0
+requests>=2.31.0
+
+# ── Web Backend ─────────────────────────────────────────────────────
+Django>=4.2
+djangorestframework>=3.14.0
+
+# ── Optional audio / voice features
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13           # Required by SpeechRecognition for microphone access
+pyttsx3>=2.90

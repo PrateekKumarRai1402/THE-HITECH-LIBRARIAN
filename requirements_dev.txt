@@ -1,0 +1,13 @@
+# Minimal requirements to run the web UI for quick testing
+Django>=4.2
+Pillow>=10.0.0
+djangorestframework>=3.14.0
+streamlit>=1.26.0
+requests>=2.31.0
+
+# Optional hardware / computer vision dependencies
+# opencv-python-headless
+# face-recognition
+# pyzbar
+# SpeechRecognition
+# pyttsx3
